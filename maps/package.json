@@ -3,7 +3,7 @@
     "dev": "npx parcel index.html"
   },
   "devDependencies": {
-    "@faker-js/faker": "^8.4.1",
+    "@faker-js/faker": "^10.5.0",
     "buffer": "^6.0.3"
   },
   "dependencies": {
